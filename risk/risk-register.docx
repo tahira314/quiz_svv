@@ -1,0 +1,5 @@
+| Risk ID | Risk Description       | Impact | Probability | Mitigation               |
+| ------- | ---------------------- | ------ | ----------- | ------------------------ |
+| R1      | Data Breach            | High   | Medium      | Use encryption & HTTPS   |
+| R2      | Session Hijacking      | Medium | Medium      | Secure cookies & timeout |
+| R3      | Incorrect Transactions | High   | Low         | Input validation checks  |

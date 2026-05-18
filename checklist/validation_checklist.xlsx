@@ -1,0 +1,8 @@
+| ID    | Feature        | Validation Check        | Expected Result               | Status | Evidence        |
+| ----- | -------------- | ----------------------- | ----------------------------- | ------ | --------------- |
+| VC-01 | Login          | Enter valid credentials | User logs in successfully     | Pass   | login.png       |
+| VC-02 | Login Security | Enter invalid password  | Error message displayed       | Pass   | error.png       |
+| VC-03 | Transaction    | Transfer money          | Balance updates correctly     | Pass   | transaction.png |
+| VC-04 | Session        | Stay idle for 5 minutes | User logged out automatically | Pass   | timeout.png     |
+| VC-05 | Mobile UI      | Open on mobile device   | Layout responsive             | Pass   | mobile.png      |
+| VC-06 | Audit Log      | Perform transaction     | Log entry recorded            | Pass   | log.txt         |
